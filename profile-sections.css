@@ -137,13 +137,16 @@
 }
 
 .talk-title a {
-    color: inherit;
-    text-decoration: none;
+    color: var(--accent-dark);
+    text-decoration: underline;
+    text-decoration-color: #b9c9e6;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
 }
 
 .talk-title a:hover {
     color: var(--accent);
-    text-decoration: underline;
+    text-decoration-color: currentColor;
 }
 
 .talk-meta {
@@ -222,4 +225,12 @@
 
 .talk-more[open] .talk-more-close {
     display: inline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .styled-link,
+    .talk-item,
+    .paper-item {
+        transition: none;
+    }
 }
