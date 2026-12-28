@@ -14,7 +14,7 @@
       "venue": "RecSys (USRW workshop)",
       "year": 2026,
       "selected": true,
-      "links": [],
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2609.25825"}],
       "awards": []
     },
     {
@@ -30,7 +30,44 @@
       "authors": ["Aleksandr V. Petrov", "Praveen Chandar", "Paul N. Bennett", "Hugues Bouchard", "Mounia Lalmas"],
       "venue": "RecSys",
       "year": 2026,
-      "links": [],
+      "selected": true,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2608.19833"},
+                {"name": "code", "url": "https://github.com/spotify-research/sequential-capacity-probes"}],
+      "awards": []
+    },
+    {
+      "title": "URecJPQ: Memory-efficient Multimodal Recommendation Models through RecJPQ in Large-Scale Scenarios",
+      "authors": ["Giuseppe Spillo", "Zixuan Yi", "Aleksandr V. Petrov", "Cataldo Musto", "Craig Macdonald", "Iadh Ounis"],
+      "venue": "JIIS",
+      "year": 2026,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2606.23291"},
+                {"name": "code", "url": "https://github.com/giuspillo/urecjpq"}],
+      "awards": []
+    },
+    {
+      "title": "Fast Adversarial Attacks with Gradient Prediction",
+      "authors": ["Kamil Ciosek", "Aleksandr V. Petrov", "Nicolò Felicioni", "Konstantina Palla"],
+      "venue": "arXiv",
+      "year": 2026,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2605.14868"}],
+      "awards": []
+    },
+    {
+      "title": "eSASRec: Enhancing Transformer-based Recommendations in a Modular Fashion",
+      "authors": ["Daria Tikhonovich", "Nikita Zelinskiy", "Aleksandr V. Petrov", "Mayya Spirina", "Andrei Semenov", "Andrey V. Savchenko", "Sergei Kuliev"],
+      "venue": "RecSys",
+      "year": 2025,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2508.06450"},
+                {"name": "code", "url": "https://github.com/blondered/transformer_benchmark"}],
+      "awards": []
+    },
+    {
+      "title": "Balancing Accuracy and Novelty with Sub-Item Popularity",
+      "authors": ["Chiara Mallamaci", "Aleksandr V. Petrov", "Alberto Carlo Maria Mancino", "Vito Walter Anelli", "Tommaso Di Noia", "Craig Macdonald"],
+      "venue": "RecSys",
+      "year": 2025,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2508.05198"},
+                {"name": "code", "url": "https://github.com/sisinflab/Sub-id-Popularity"}],
       "awards": []
     },
     {
@@ -88,6 +125,15 @@
                 {"name": "code", "url": "https://github.com/asash/gsasrec"}, 
                 {"name": "code (pytorch)", "url": "https://github.com/asash/gSASRec-pytorch"}],
        "awards": []
+    },
+    {
+      "title": "Revisiting BPR: A Replicability Study of a Common Recommender System Baseline",
+      "authors": ["Aleksandr Milogradskii", "Oleg Lashinin", "Alexander P", "Marina Ananyeva", "Sergey Kolesnikov"],
+      "venue": "RecSys",
+      "year": 2024,
+      "links": [{"name": "paper", "url": "https://arxiv.org/abs/2409.14217"},
+                {"name": "code", "url": "https://github.com/nemexur/revisit-bpr"}],
+      "awards": []
     },
     {
       "title": "Enhancing Sequential Music Recommendation with Personalized Popularity Awareness",
