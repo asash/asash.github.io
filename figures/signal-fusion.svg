@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" viewBox="0 0 480 340" role="img" aria-label="The same training example enters a cross-encoder twice, once with behavioural statistics and once with them removed.">
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0 0L13 5L0 10Z"/></marker></defs>
+<text x="140" y="24" font-size="16" text-anchor="middle" fill="#000" font-weight="400">The same example, twice</text>
+<rect x="8" y="38" width="62" height="44" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="39.0" y="65.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">query</text>
+<rect x="70" y="38" width="54" height="44" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="97.0" y="65.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">item</text>
+<rect x="124" y="38" width="66" height="44" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="157.0" y="65.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">user</text>
+<rect x="190" y="38" width="82" height="44" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="231.0" y="65.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">stats</text>
+<rect x="8" y="104" width="62" height="44" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="39.0" y="131.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">query</text>
+<rect x="70" y="104" width="54" height="44" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="97.0" y="131.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">item</text>
+<rect x="124" y="104" width="66" height="44" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="157.0" y="131.95" font-size="17" text-anchor="middle" fill="#000" font-weight="400">user</text>
+<rect x="190" y="104" width="82" height="44" fill="#fff" stroke="#666" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="231" y="132" font-size="17" text-anchor="middle" fill="#aaa" font-weight="400">stats</text>
+<path d="M202 112l58 28M260 112l-58 28" stroke="#a51d16" stroke-width="3"/>
+<path d="M274 60C296 60 296 84 318 86" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M274 126C296 126 296 106 318 104" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="330" y="54" width="118" height="62" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<rect x="325" y="59" width="118" height="62" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<rect x="320" y="64" width="118" height="62" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="379.0" y="90.63000000000001" font-size="19" text-anchor="middle" fill="#000" font-weight="400">Cross-</text>
+<text x="379.0" y="112.67" font-size="19" text-anchor="middle" fill="#000" font-weight="400">encoder</text>
+<path d="M379 128V176" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="330" y="178" width="98" height="40" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="379.0" y="204.3" font-size="18" text-anchor="middle" fill="#000" font-weight="400">score</text>
+<text x="8" y="214" font-size="20" text-anchor="start" fill="#a51d16" font-weight="700">Without this, it leans</text>
+<text x="8" y="239" font-size="20" text-anchor="start" fill="#a51d16" font-weight="700">on statistics too much!</text>
+<text x="8" y="306" font-size="17" text-anchor="start" fill="#000" font-weight="400">When statistics are missing:</text>
+<text x="232" y="306" font-size="17" text-anchor="start" fill="#5b8a1f" font-weight="700">+4.0% ranking quality</text>
+<text x="232" y="326" font-size="14" text-anchor="start" fill="#000" font-weight="400">compared with naive training</text>
+</svg>

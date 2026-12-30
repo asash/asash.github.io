@@ -4,7 +4,9 @@
       "authors": ["Aleksandr V. Petrov", "Tarun Chillara", "Matthew D. Moellman", "Lucas de Haas", "Yabai Song", "Alina Susoykina", "Melissa Crawford", "Gabriel Negash", "Erik Franco", "Tasnim Rahman", "Binal Jhaveri", "Shubham Bansal", "Hugues Bouchard", "Roberto Mirizzi", "Mounia Lalmas", "Aloïs Gruson"],
       "venue": "RecSys",
       "year": 2026,
-      "selected": true,
+      "selected": 3,
+      "summary": "An LLM reads a listener’s taste and writes a hypothesis for a shelf in plain words. Generative retrieval finds items for it, then the best ones stay.",
+      "figure": "figures/shelf-generation.svg",
       "links": [{"name": "paper", "url": "https://arxiv.org/abs/2607.25823"}],
       "awards": ["Industry Track"]
     },
@@ -13,7 +15,9 @@
       "authors": ["Aleksandr V. Petrov", "Nathan Stein", "Erik Lybecker", "Emma Schüldt", "Daniel Lazarovski", "Hugues Bouchard", "Mounia Lalmas"],
       "venue": "RecSys (USRW workshop)",
       "year": 2026,
-      "selected": true,
+      "selected": 4,
+      "summary": "Click statistics help ranking so much that a model starts to depend on them. We show each training example twice, with and without them, so it learns to cope.",
+      "figure": "figures/signal-fusion.svg",
       "links": [{"name": "paper", "url": "https://arxiv.org/abs/2609.25825"}],
       "awards": []
     },
@@ -30,7 +34,9 @@
       "authors": ["Aleksandr V. Petrov", "Praveen Chandar", "Paul N. Bennett", "Hugues Bouchard", "Mounia Lalmas"],
       "venue": "RecSys",
       "year": 2026,
-      "selected": true,
+      "selected": 1,
+      "summary": "Counting which item follows which beats eSASRec, a strong Transformer, on four of five popular benchmarks. Such datasets say little about progress in sequence modelling.",
+      "figure": "figures/benchmarks.svg",
       "links": [{"name": "paper", "url": "https://arxiv.org/abs/2608.19833"},
                 {"name": "code", "url": "https://github.com/spotify-research/sequential-capacity-probes"}],
       "awards": []
@@ -75,7 +81,6 @@
       "authors": ["Aleksandr V. Petrov", "Michael Murtagh", "Karthik Nagesh"],
       "venue": "RecSys (CONSEQUENCES workshop)",
       "year": 2025,
-      "selected": true,
       "links": [{"name": "paper", "url": "https://arxiv.org/abs/2509.03696"}],
       "awards": []
     },
@@ -92,7 +97,9 @@
       "authors": ["Aleksandr V. Petrov", "Craig Macdonald", "Nicola Tonellotto"],
       "venue": "SIGIR",
       "year": 2025,
-      "selected": true,
+      "selected": 7,
+      "summary": "Score the most promising pieces of item codes first, and stop once nothing left can reach the top. The result is exactly the same, with far fewer items scored.",
+      "figure": "figures/dynamic-pruning.svg",
       "links":  [{"name": "paper", "url": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729963"},
                 {"name": "code", "url": "https://github.com/asash/recjpq_dp_pruning"}],
        "awards": []
@@ -128,7 +135,7 @@
     },
     {
       "title": "Revisiting BPR: A Replicability Study of a Common Recommender System Baseline",
-      "authors": ["Aleksandr Milogradskii", "Oleg Lashinin", "Alexander P", "Marina Ananyeva", "Sergey Kolesnikov"],
+      "authors": ["Aleksandr Milogradskii", "Oleg Lashinin", "Aleksandr V. Petrov", "Marina Ananyeva", "Sergey Kolesnikov"],
       "venue": "RecSys",
       "year": 2024,
       "links": [{"name": "paper", "url": "https://arxiv.org/abs/2409.14217"},
@@ -213,7 +220,9 @@
       "authors": ["Aleksandr V. Petrov", "Craig Macdonald"],
       "venue": "RecSys",
       "year": 2023,
-      "selected": true,
+      "selected": 6,
+      "summary": "Trained on too few negatives, SASRec is almost sure about every top item at once. A new loss, gBCE, and more negatives bring the probabilities back to earth.",
+      "figure": "figures/gsasrec.svg",
       "links": [{"name": "pdf", "url": "https://arxiv.org/pdf/2308.07192.pdf"},
                 {"name": "code", "url": "https://github.com/asash/gSASRec-pytorch"}
               ],
@@ -225,7 +234,9 @@
     "authors": ["Aleksandr V. Petrov", "Craig Macdonald"],
     "venue": "SIGIR (Gen-IR workshop)",
     "year": 2023,
-    "selected": true,
+    "selected": 5,
+    "summary": "Buy a coffee machine, and classic recommenders offer you beans, beans and more beans. GPTRec picks items one at a time and looks at what it has already picked.",
+    "figure": "figures/gptrec.svg",
     "links": [{"name": "pdf", "url": "https://arxiv.org/pdf/2306.11114.pdf"}],
     "awards": []
   },
@@ -254,6 +265,9 @@
     "authors": ["Aleksandr V. Petrov", "Craig Macdonald"],
     "venue": "RecSys",
     "year": 2022,
+    "selected": 2,
+    "summary": "Does BERT4Rec beat SASRec? Published papers disagree. We reviewed 134 comparisons and found a likely cause: the original code, with its default settings, stops training far too early.",
+    "figure": "figures/bert4rec.svg",
     "links": [{"name": "pdf", "url": "https://eprints.gla.ac.uk/275645/2/275645.pdf"},
       {"name": "code", "url": "https://github.com/asash/bert4rec_repro"}],
     "awards": []

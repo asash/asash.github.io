@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" viewBox="0 0 480 340" role="img" aria-label="Pairwise links from each history item to the next one, above a table where the pairwise model wins on four of five datasets.">
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0 0L13 5L0 10Z"/></marker></defs>
+<text x="100" y="166" font-size="15" text-anchor="middle" fill="#000" font-weight="400">User history</text>
+<rect x="12" y="106" width="50" height="40" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="37.0" y="132.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">i₁</text>
+<rect x="62" y="106" width="50" height="40" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="87.0" y="132.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">i₂</text>
+<rect x="112" y="106" width="50" height="40" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="137.0" y="132.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">i₃</text>
+<rect x="162" y="106" width="50" height="40" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="187.0" y="132.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">i₄</text>
+<rect x="330" y="106" width="62" height="40" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="361.0" y="132.3" font-size="18" text-anchor="middle" fill="#000" font-weight="400">next?</text>
+<path d="M37 104C60 14 330 4 352 104" fill="none" stroke="#000" stroke-width="0.8" marker-end="url(#ar)"/>
+<path d="M87 104C110 30 324 20 356 104" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M137 104C160 46 318 36 360 104" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<path d="M187 104C210 62 312 52 364 104" fill="none" stroke="#000" stroke-width="3.4" marker-end="url(#ar)"/>
+<text x="432" y="60" font-size="15" text-anchor="middle" fill="#000" font-weight="400">pairs only,</text>
+<text x="432" y="78" font-size="15" text-anchor="middle" fill="#000" font-weight="400">recent ones</text>
+<text x="432" y="96" font-size="15" text-anchor="middle" fill="#000" font-weight="400">weigh more</text>
+<rect x="8" y="184" width="92" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="54.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">NDCG@10</text>
+<rect x="100" y="184" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="137.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">Beauty</text>
+<rect x="174" y="184" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="211.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">Sports</text>
+<rect x="248" y="184" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="285.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">Toys</text>
+<rect x="322" y="184" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="359.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">ML-1M</text>
+<rect x="396" y="184" width="76" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="434.0" y="205.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">ML-20M</text>
+<rect x="8" y="216" width="92" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="54.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">eSASRec</text>
+<rect x="100" y="216" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="137.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0524</text>
+<rect x="174" y="216" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="211.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0324</text>
+<rect x="248" y="216" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="285.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0533</text>
+<rect x="322" y="216" width="74" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="359.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.1739</text>
+<rect x="396" y="216" width="76" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="434.0" y="237.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.1969</text>
+<rect x="8" y="248" width="92" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="54.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">Pairs only</text>
+<rect x="100" y="248" width="74" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="137.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0635</text>
+<rect x="174" y="248" width="74" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="211.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0371</text>
+<rect x="248" y="248" width="74" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="285.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.0738</text>
+<rect x="322" y="248" width="74" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="359.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.1815</text>
+<rect x="396" y="248" width="76" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="434.0" y="269.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">.1431</text>
+<rect x="100" y="248" width="296" height="32" fill="none" stroke="#5b8a1f" stroke-width="5"/>
+<text x="8" y="318" font-size="21" text-anchor="start" fill="#d00000" font-weight="700">Do these benchmarks need a Transformer?</text>
+</svg>

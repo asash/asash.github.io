@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" viewBox="0 0 480 340" role="img" aria-label="Sub-item scores sorted within three splits, a running top three, and a stopping rule comparing the best remaining score with the threshold.">
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0 0L13 5L0 10Z"/></marker></defs>
+<text x="150" y="20" font-size="16" text-anchor="middle" fill="#000" font-weight="400">Sub-item scores, sorted</text>
+<rect x="8" y="30" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="28.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">25</text>
+<rect x="48" y="30" width="48" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="72.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.9</text>
+<rect x="8" y="62" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="28.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">3</text>
+<rect x="48" y="62" width="48" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="72.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.7</text>
+<rect x="8" y="94" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="28.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">12</text>
+<rect x="48" y="94" width="48" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="72.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.2</text>
+<rect x="8" y="126" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="28.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">8</text>
+<rect x="48" y="126" width="48" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="72.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.1</text>
+<rect x="106" y="30" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="126.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">7</text>
+<rect x="146" y="30" width="48" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="170.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.8</text>
+<rect x="106" y="62" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="126.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">44</text>
+<rect x="146" y="62" width="48" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="170.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.5</text>
+<rect x="106" y="94" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="126.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2</text>
+<rect x="146" y="94" width="48" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="170.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.3</text>
+<rect x="106" y="126" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="126.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">19</text>
+<rect x="146" y="126" width="48" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="170.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.1</text>
+<rect x="204" y="30" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="224.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2</text>
+<rect x="244" y="30" width="48" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="268.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">1.1</text>
+<rect x="204" y="62" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="224.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">134</text>
+<rect x="244" y="62" width="48" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="268.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.6</text>
+<rect x="204" y="94" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="224.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">5</text>
+<rect x="244" y="94" width="48" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="268.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.2</text>
+<rect x="204" y="126" width="40" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="224.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">125</text>
+<rect x="244" y="126" width="48" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="268.0" y="147.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">0.0</text>
+<rect x="8" y="30" width="284" height="64" fill="none" stroke="#5b8a1f" stroke-width="5"/>
+<path d="M296 62H330" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="404" y="20" font-size="16" text-anchor="middle" fill="#000" font-weight="400">Top 3 so far</text>
+<rect x="334" y="30" width="34" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="351.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">25</text>
+<rect x="368" y="30" width="34" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="385.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">7</text>
+<rect x="402" y="30" width="34" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="419.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2</text>
+<rect x="436" y="30" width="42" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="457.0" y="51.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2.8</text>
+<rect x="334" y="62" width="34" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="351.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">25</text>
+<rect x="368" y="62" width="34" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="385.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">44</text>
+<rect x="402" y="62" width="34" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="419.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2</text>
+<rect x="436" y="62" width="42" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="457.0" y="83.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2.5</text>
+<rect x="334" y="94" width="34" height="32" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="351.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">3</text>
+<rect x="368" y="94" width="34" height="32" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="385.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">7</text>
+<rect x="402" y="94" width="34" height="32" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="419.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">134</text>
+<rect x="436" y="94" width="42" height="32" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="457.0" y="115.25" font-size="15" text-anchor="middle" fill="#000" font-weight="400">2.1</text>
+<text x="150" y="180" font-size="15" text-anchor="middle" fill="#000" font-weight="400" font-style="italic">not scored yet</text>
+<path d="M404 128V152" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="404" y="172" font-size="16" text-anchor="middle" fill="#000" font-weight="400">to get in, beat 2.1</text>
+<text x="8" y="216" font-size="18" text-anchor="start" fill="#000" font-weight="400">Best case for anything left:</text>
+<text x="8" y="242" font-size="20" text-anchor="start" fill="#000" font-weight="700">0.2 + 0.3 + 0.2 = 0.7</text>
+<rect x="276" y="200" width="196" height="56" fill="#fff" stroke="#5b8a1f" stroke-width="6"/>
+<text x="374" y="235" font-size="20" text-anchor="middle" fill="#5b8a1f" font-weight="700">0.7 &lt; 2.1, stop!</text>
+<text x="8" y="292" font-size="18" text-anchor="start" fill="#000" font-weight="400">2.2 million items:</text>
+<text x="8" y="318" font-size="18" text-anchor="start" fill="#000" font-weight="700">64× faster median scoring than the default</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" viewBox="0 0 480 340" role="img" aria-label="Of 134 published comparisons, BERT4Rec wins 86, SASRec wins 32 and 16 are ties. Below, the original code needs 21 hours of training instead of the default 42 minutes to match the reported result.">
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0 0L13 5L0 10Z"/></marker></defs>
+<text x="8" y="22" font-size="17" text-anchor="start" fill="#000" font-weight="700">BERT4Rec vs SASRec, 134 published comparisons</text>
+<rect x="8" y="38" width="298" height="46" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="157.0" y="67.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">86</text>
+<rect x="306" y="38" width="111" height="46" fill="#c5e2fb" stroke="#666" stroke-width="1.5"/>
+<text x="361.5" y="67.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">32</text>
+<rect x="417" y="38" width="55" height="46" fill="#fffdc4" stroke="#666" stroke-width="1.5"/>
+<text x="444.5" y="67.65" font-size="19" text-anchor="middle" fill="#000" font-weight="400">16</text>
+<text x="157" y="104" font-size="15" text-anchor="middle" fill="#000" font-weight="400">BERT4Rec wins</text>
+<text x="361" y="104" font-size="15" text-anchor="middle" fill="#000" font-weight="400">SASRec wins</text>
+<text x="445" y="104" font-size="15" text-anchor="middle" fill="#000" font-weight="400">ties</text>
+<text x="8" y="146" font-size="20" text-anchor="start" fill="#a51d16" font-weight="700">Same two models, different winners!</text>
+<text x="8" y="196" font-size="17" text-anchor="start" fill="#000" font-weight="700">Training the original code (ML-1M)</text>
+<text x="8" y="231" font-size="16" text-anchor="start" fill="#000" font-weight="400">default</text>
+<rect x="92" y="212" width="10" height="28" fill="#efc4fb" stroke="#666" stroke-width="1.5"/>
+<text x="112" y="231" font-size="16" text-anchor="start" fill="#000" font-weight="400">42 min: 37% below the reported NDCG</text>
+<text x="8" y="275" font-size="16" text-anchor="start" fill="#000" font-weight="400">30× longer</text>
+<rect x="92" y="256" width="300" height="28" fill="#cbfdc4" stroke="#666" stroke-width="1.5"/>
+<text x="242.0" y="275.6" font-size="16" text-anchor="middle" fill="#000" font-weight="400">21 hours</text>
+<rect x="92" y="256" width="300" height="28" fill="none" stroke="#5b8a1f" stroke-width="5"/>
+<text x="92" y="314" font-size="18" text-anchor="start" fill="#5b8a1f" font-weight="700">matches the reported NDCG</text>
+</svg>

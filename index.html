@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Aleksandr V. Petrov — Research Scientist</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aleksandr V. Petrov — Research Scientist at Spotify working on foundation models for search and recommendation.">
-    <link rel="stylesheet" href="style.css?v=20261130-3">
-    <link rel="stylesheet" href="profile-sections.css?v=20261130-3">
-    <link rel="stylesheet" href="publications.css?v=20261130-3">
+  <title>Aleksandr V. Petrov — Research Scientist</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aleksandr V. Petrov — Research Scientist at Spotify working on foundation models for search and recommendation.">
+  <base target="_blank">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="style.css?v=20261230-1">
 </head>
 <body>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N2VQB1X5MM"></script>
@@ -18,308 +20,188 @@
     gtag('config', 'G-N2VQB1X5MM');
 </script>
 
-<header>
-    <div class="container">
-        <div class="profile">
-            <div class="name-title">
-                <h1>Aleksandr V. Petrov</h1>
-                <h2>Research Scientist, Spotify · Foundation Models for Search &amp; Recommendation</h2>
-            </div>
-            <img src="profile.jpg" alt="Aleksandr V. Petrov">
-        </div>
-        <nav aria-label="Profile links">
-            <ul>
-                <li><a href="cv.html" target="_blank" rel="noopener">CV</a></li>
-                <li><a href="https://www.linkedin.com/in/asash/" target="_blank" rel="noopener">LinkedIn</a></li>
-                <li><a href="https://github.com/asash" target="_blank" rel="noopener">GitHub</a></li>
-                <li><a href="https://scholar.google.com/citations?user=Cw7DY8IAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-                <li><a href="https://asash.github.io/pdf/AleksandrPetrovThesis.pdf" target="_blank" rel="noopener">Thesis</a></li>
-            </ul>
-        </nav>
+<header class="block">
+  <nav aria-label="Page sections"><a target="_self" href="#about">About</a> <a target="_self" href="#papers">Papers</a> <a target="_self" href="#talks">Talks</a> <a target="_self" href="#publications">All publications</a></nav>
+  <div class="hero" id="about">
+    <div>
+      <h1>Aleksandr V. Petrov</h1>
+      <p>I am a <strong>Research Scientist at Spotify</strong>, where I focus on making <strong>generative language models</strong> work effectively for search and recommendation tasks. I recently completed my PhD in Machine Learning at the <strong>University of Glasgow</strong> (awarded with distinction), supervised by <a href="https://www.dcs.gla.ac.uk/~craigm/">Prof. Craig Macdonald</a> and <a href="https://www.dcs.gla.ac.uk/~ounis/">Prof. Iadh Ounis</a>. My doctoral research on transformer models for sequential recommendation was recognised with the <strong>Best Paper Award at RecSys 2023</strong> and a nomination at RecSys 2022.</p>
+      <p class="contacts"><a href="cv.html">CV</a> <a href="https://scholar.google.com/citations?user=Cw7DY8IAAAAJ&amp;hl=en">Google Scholar</a> <a href="https://github.com/asash">GitHub</a> <a href="https://www.linkedin.com/in/asash/">LinkedIn</a> <a href="pdf/AleksandrPetrovThesis.pdf">Thesis</a> <a href="mailto:firexel@gmail.com">firexel@gmail.com</a></p>
     </div>
+    <img src="profile.jpg" alt="Aleksandr V. Petrov" width="931" height="931">
+    <dl class="facts">
+      <div><dt>I study</dt><dd>When language models truly understand users, and when simple counting is enough</dd></div>
+      <div><dt>Best paper</dt><dd><a href="https://arxiv.org/pdf/2308.07192.pdf">gSASRec</a>, RecSys 2023</dd></div>
+      <div><dt>Most cited</dt><dd><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf">Replicability study of BERT4Rec</a>, RecSys 2022</dd></div>
+      <div><dt>PhD</dt><dd>University of Glasgow, 2025</dd></div>
+      <div><dt>Reviewing</dt><dd>PC member: RecSys, WWW, ECIR</dd></div>
+      <div><dt>Industry</dt><dd>Spotify; earlier Viator, Amazon, Yandex</dd></div>
+    </dl>
+  </div>
 </header>
 
 <main>
-    <section aria-labelledby="about-heading">
-        <div class="container about-card">
-            <h2 class="section-heading" id="about-heading">About me</h2>
-            <div class="about-copy">
-                <p>I am a <strong>Research Scientist at Spotify</strong>, where I focus on making <strong>generative language models</strong> work effectively for search and recommendation tasks. I recently completed my PhD in Machine Learning at the <strong>University of Glasgow</strong> (awarded with distinction), supervised by <a href="https://www.dcs.gla.ac.uk/~craigm/">Prof. Craig Macdonald</a> and <a href="https://www.dcs.gla.ac.uk/~ounis/">Prof. Iadh Ounis</a>. My doctoral research on transformer models for sequential recommendation was recognised with the <strong>Best Paper Award at RecSys 2023</strong> and a nomination at RecSys 2022.</p>
-                <p>During my PhD I stayed close to industry: I interned as an Applied Scientist at <strong>Amazon</strong> in 2022 and 2024, building identity-free advertising training pipelines and user-modelling methods, and deployed production semantic search at <strong>Viator (Tripadvisor)</strong> in 2025. Before the PhD, I spent four years at <strong>Amazon</strong> as a Senior Software Engineer and ML Technical Lead, and earlier co-founded <strong>E-Contenta</strong>, a startup providing white-label recommender systems for media platforms.</p>
-                <p>My research is published in top-tier venues including <strong>SIGIR, RecSys, WSDM, and ECIR</strong>, as well as <strong>ACM Transactions on Recommender Systems (TORS)</strong>. I actively serve the research community as a PC member for <strong>RecSys, WWW, and ECIR</strong>, and as a reviewer for journals such as TOIS and TKDD.</p>
-                <p>In my free time, I enjoy driving through the Scottish Highlands, studying languages, and reading fantasy books.</p>
-                <p class="contact-line">Get in touch: <a href="mailto:firexel@gmail.com">firexel@gmail.com</a></p>
-            </div>
-            <ul class="interest-list" aria-label="Research interests">
-                <li>Generative RecSys</li>
-                <li>Large Language Models</li>
-                <li>Search &amp; Information Retrieval</li>
-                <li>Sequential Modelling</li>
-                <li>Production-scale Personalisation</li>
-            </ul>
-        </div>
-    </section>
+  <section class="block" id="papers">
+    <h2>Selected papers</h2>
+    <!-- Generated by build.py from papers.json: edit the JSON, not this list. -->
+    <ul class="papers">
+      <!-- publications:selected:start -->
+      <li><a class="figure" href="https://arxiv.org/abs/2608.19833"><img src="figures/benchmarks.svg" alt="Pairwise links from each history item to the next one, above a table where the pairwise model wins on four of five datasets." width="480" height="340"></a><div><span class="venue">RecSys 2026</span><h3><a href="https://arxiv.org/abs/2608.19833">Do Sequential Recommendation Benchmarks Really Require Higher-Order Sequence Modelling?</a></h3><p>Counting which item follows which beats eSASRec, a strong Transformer, on four of five popular benchmarks. Such datasets say little about progress in sequence modelling.</p><small><b>Aleksandr V. Petrov</b>, Praveen Chandar, Paul N. Bennett, Hugues Bouchard, Mounia Lalmas</small><p class="links"><a href="https://arxiv.org/abs/2608.19833">paper</a> <a href="https://github.com/spotify-research/sequential-capacity-probes">code</a></p></div></li>
+      <li><a class="figure" href="https://eprints.gla.ac.uk/275645/2/275645.pdf"><img src="figures/bert4rec.svg" alt="Of 134 published comparisons, BERT4Rec wins 86, SASRec wins 32 and 16 are ties. Below, the original code needs 21 hours of training instead of the default 42 minutes to match the reported result." width="480" height="340"></a><div><span class="venue">RecSys 2022</span><h3><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf">A Systematic Review and Replicability Study of BERT4Rec for Sequential Recommendation</a></h3><p>Does BERT4Rec beat SASRec? Published papers disagree. We reviewed 134 comparisons and found a likely cause: the original code, with its default settings, stops training far too early.</p><small><b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf">pdf</a> <a href="https://github.com/asash/bert4rec_repro">code</a></p></div></li>
+      <li><a class="figure" href="https://arxiv.org/abs/2607.25823"><img src="figures/shelf-generation.svg" alt="A user profile goes into an LLM, which writes a shelf hypothesis; semantic IDs are generated and the best items form a shelf." width="480" height="340"></a><div><span class="venue">RecSys 2026 <em class="tag">Industry Track</em></span><h3><a href="https://arxiv.org/abs/2607.25823">Hypothesis-Driven Shelf Generation for Personalised Recommendation</a></h3><p>An LLM reads a listener’s taste and writes a hypothesis for a shelf in plain words. Generative retrieval finds items for it, then the best ones stay.</p><small><b>Aleksandr V. Petrov</b>, Tarun Chillara, Matthew D. Moellman, Lucas de Haas, Yabai Song and 11 others</small><p class="links"><a href="https://arxiv.org/abs/2607.25823">paper</a></p></div></li>
+      <li><a class="figure" href="https://arxiv.org/abs/2609.25825"><img src="figures/signal-fusion.svg" alt="The same training example enters a cross-encoder twice, once with behavioural statistics and once with them removed." width="480" height="340"></a><div><span class="venue">RecSys (USRW workshop) 2026</span><h3><a href="https://arxiv.org/abs/2609.25825">Robust Fusion of Semantic and Behavioural Signals for LLM Reranking in Personalised Search</a></h3><p>Click statistics help ranking so much that a model starts to depend on them. We show each training example twice, with and without them, so it learns to cope.</p><small><b>Aleksandr V. Petrov</b>, Nathan Stein, Erik Lybecker, Emma Schüldt, Daniel Lazarovski and 2 others</small><p class="links"><a href="https://arxiv.org/abs/2609.25825">paper</a></p></div></li>
+      <li><a class="figure" href="https://arxiv.org/pdf/2306.11114.pdf"><img src="figures/gptrec.svg" alt="Top-K recommends four kinds of coffee beans; Next-K generates beans, a mug, filters and a fantasy book, each depending on the previous ones." width="480" height="340"></a><div><span class="venue">SIGIR (Gen-IR workshop) 2023</span><h3><a href="https://arxiv.org/pdf/2306.11114.pdf">Generative Sequential Recommendation with GPTRec</a></h3><p>Buy a coffee machine, and classic recommenders offer you beans, beans and more beans. GPTRec picks items one at a time and looks at what it has already picked.</p><small><b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2306.11114.pdf">pdf</a></p></div></li>
+      <li><a class="figure" href="https://arxiv.org/pdf/2308.07192.pdf"><img src="figures/gsasrec.svg" alt="Predicted probabilities for one user: SASRec gives about one to every top item and sums to 338, gSASRec sums to about one." width="480" height="340"></a><div><span class="venue">RecSys 2023 <em class="tag">Best Paper Award</em></span><h3><a href="https://arxiv.org/pdf/2308.07192.pdf">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling</a></h3><p>Trained on too few negatives, SASRec is almost sure about every top item at once. A new loss, gBCE, and more negatives bring the probabilities back to earth.</p><small><b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2308.07192.pdf">pdf</a> <a href="https://github.com/asash/gSASRec-pytorch">code</a></p></div></li>
+      <li><a class="figure" href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963"><img src="figures/dynamic-pruning.svg" alt="Sub-item scores sorted within three splits, a running top three, and a stopping rule comparing the best remaining score with the threshold." width="480" height="340"></a><div><span class="venue">SIGIR 2025</span><h3><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963">Efficient Recommendation with Millions of Items by Dynamic Pruning of Sub-Item Embeddings</a></h3><p>Score the most promising pieces of item codes first, and stop once nothing left can reach the top. The result is exactly the same, with far fewer items scored.</p><small><b>Aleksandr V. Petrov</b>, Craig Macdonald, Nicola Tonellotto</small><p class="links"><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963">paper</a> <a href="https://github.com/asash/recjpq_dp_pruning">code</a></p></div></li>
+      <!-- publications:selected:end -->
+    </ul>
+  </section>
 
-    <section class="selected-publications" aria-labelledby="selected-publications-heading">
-        <div class="container">
-            <div class="section-intro">
-                <div>
-                    <p class="eyebrow">Research &amp; practice</p>
-                    <h2 class="section-heading" id="selected-publications-heading">Selected publications</h2>
-                </div>
-                <a class="section-link" href="#all-publications-heading">View all publications</a>
-            </div>
-            <ul class="publication-list" id="selected-publications-list">
-                <!-- publications:selected:start -->
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span></span><span class="badge award-badge">Industry Track</span></div><div class="title-authors-wrapper"><div class="paper-title">Hypothesis-Driven Shelf Generation for Personalised Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Tarun Chillara, Matthew D. Moellman, Lucas de Haas, Yabai Song, Alina Susoykina, Melissa Crawford, Gabriel Negash, Erik Franco, Tasnim Rahman, Binal Jhaveri, Shubham Bansal, Hugues Bouchard, Roberto Mirizzi, Mounia Lalmas, Aloïs Gruson</span><a href="https://arxiv.org/abs/2607.25823" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span><span class="venue-workshop">USRW workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Robust Fusion of Semantic and Behavioural Signals for LLM Reranking in Personalised Search</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Nathan Stein, Erik Lybecker, Emma Schüldt, Daniel Lazarovski, Hugues Bouchard, Mounia Lalmas</span><a href="https://arxiv.org/abs/2609.25825" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Do Sequential Recommendation Benchmarks Really Require Higher-Order Sequence Modelling?</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Praveen Chandar, Paul N. Bennett, Hugues Bouchard, Mounia Lalmas</span><a href="https://arxiv.org/abs/2608.19833" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/spotify-research/sequential-capacity-probes" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '25</span><span class="venue-workshop">CONSEQUENCES workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">LLMs for Estimating Positional Bias in Logged Interaction Data</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Michael Murtagh, Karthik Nagesh</span><a href="https://arxiv.org/abs/2509.03696" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">SIGIR '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Efficient Recommendation with Millions of Items by Dynamic Pruning of Sub-Item Embeddings</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald, Nicola Tonellotto</span><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/asash/recjpq_dp_pruning" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '23</span></span><span class="badge award-badge">Best Paper Award</span></div><div class="title-authors-wrapper"><div class="paper-title">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2308.07192.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/gSASRec-pytorch" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">SIGIR '23</span><span class="venue-workshop">Gen-IR workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Generative Sequential Recommendation with GPTRec</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2306.11114.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a></div></div></li>
-                <!-- publications:selected:end -->
-            </ul>
-        </div>
-    </section>
+  <section class="block panel">
+    <h2>Honours</h2>
+    <ul class="honours">
+      <li><b>2023</b><strong>Best Paper Award</strong><small>ACM RecSys</small></li>
+      <li><b>2022</b><strong>Best Student Paper Nominee</strong><small>ACM RecSys</small></li>
+      <li><b>2025</b><strong>PhD with Distinction</strong><small>Viva passed with no corrections</small></li>
+      <li><b>UK</b><strong>Exceptional Talent Visa</strong><small>Research and technical track record</small></li>
+    </ul>
+  </section>
 
-    <section aria-labelledby="honours-heading">
-        <div class="container">
-            <p class="eyebrow">Recognition</p>
-            <h2 class="section-heading" id="honours-heading">Honours &amp; awards</h2>
-            <div class="honours-grid">
-                <article class="honour-card"><span>2023</span><h3>Best Paper Award</h3><p>ACM RecSys</p></article>
-                <article class="honour-card"><span>2022</span><h3>Best Student Paper Nominee</h3><p>ACM RecSys</p></article>
-                <article class="honour-card"><span>2025</span><h3>PhD with Distinction</h3><p>Viva passed with no corrections</p></article>
-                <article class="honour-card"><span>UK</span><h3>Exceptional Talent Visa</h3><p>Research and technical track record</p></article>
-            </div>
-        </div>
-    </section>
+  <section class="block">
+    <h2>More about me</h2>
+    <div class="columns">
+      <p>During my PhD I stayed close to industry: I interned as an Applied Scientist at <strong>Amazon</strong> in 2022 and 2024, building identity-free advertising training pipelines and user-modelling methods, and deployed production semantic search at <strong>Viator (Tripadvisor)</strong> in 2025. Before the PhD, I spent four years at <strong>Amazon</strong> as a Senior Software Engineer and ML Technical Lead, and earlier co-founded <strong>E-Contenta</strong>, a startup providing white-label recommender systems for media platforms.</p>
+      <p>My research is published in top-tier venues including <strong>SIGIR, RecSys, WSDM, and ECIR</strong>, as well as <strong>ACM Transactions on Recommender Systems (TORS)</strong>. I actively serve the research community as a PC member for <strong>RecSys, WWW, and ECIR</strong>, and as a reviewer for journals such as TOIS and TKDD.</p>
+      <p>In my free time, I enjoy driving through the Scottish Highlands, studying languages, and reading fantasy books.</p>
+    </div>
+  </section>
 
-    <section id="talks" aria-labelledby="talks-heading">
-        <div class="container">
-            <p class="eyebrow">Speaking</p>
-            <h2 class="section-heading" id="talks-heading">Talks &amp; tutorials</h2>
-            <ul class="talk-list">
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">Roblox</span><span class="venue-workshop">Invited talk</span></span>
-                        <time class="talk-date" datetime="2026-12-11">Dec 2026</time>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title">Hypothesis-Driven Shelf Generation for Personalised Recommendation</h3>
-                        <div class="talk-meta">
-                            <span>with Yabai Song</span>
-                            <a class="styled-link" href="https://arxiv.org/abs/2607.25823">paper</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">SEA Amsterdam</span><span class="venue-workshop">Invited talk</span></span>
-                        <span class="badge venue-badge"><span class="venue-main">Glasgow IR Seminar</span><span class="venue-workshop">Seminar talk</span></span>
-                        <span class="talk-date">Nov–Dec 2026</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://www.meetup.com/sea-search-engines-amsterdam/events/317281578/">Counting vs. Understanding: When Do Language Models Really Help in Search and Recommendation?</a></h3>
-                        <div class="talk-meta">
-                            <span>Search Engines Amsterdam (XL edition), University of Amsterdam, Nov 2026 · <a href="http://ir.dcs.gla.ac.uk/talks/">Glasgow IR Group Seminar</a>, University of Glasgow, Dec 2026</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">USRW @ RecSys '26</span><span class="venue-workshop">In-workshop tutorial</span></span>
-                        <span class="talk-date">Oct 2026</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://usrw-workshop.github.io/2026/">Dive Deep: Unified Search and Recommendation</a></h3>
-                        <div class="talk-meta">
-                            <span>Minneapolis · with Gustavo Penha</span>
-                            <a class="styled-link" href="https://usrw-workshop.github.io/2026/tutorial/">slides</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">RecSys '26</span><span class="venue-workshop">Tutorial</span></span>
-                        <span class="talk-date">Sep 2026</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://janmaltel.github.io/transformer-based-recsys-tutorial/">Transformer-based Sequential Recommender Systems</a></h3>
-                        <div class="talk-meta">
-                            <span>ACM RecSys 2026, Minneapolis · with Jan Malte Lichtenberg</span>
-                            <a class="styled-link" href="https://janmaltel.github.io/transformer-based-recsys-tutorial/slides/index.html">slides</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">Recsperts</span><span class="venue-workshop">Podcast</span></span>
-                        <span class="talk-date">Aug 2025</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://recsperts.com/episodes/29-transformers-for-recommender-systems-with-craig-macdonald-and-sasha-petrov">Transformers for Recommender Systems</a></h3>
-                        <div class="talk-meta">
-                            <span>Recsperts, episode 29 · with Craig Macdonald</span>
-                            <a class="styled-link" href="https://open.spotify.com/episode/5DLy3bzJE1MX6v9uvrPo29">Spotify</a>
-                            <a class="styled-link" href="https://podcasts.apple.com/us/podcast/29-transformers-for-recommender-systems-with-craig/id1587222271?i=1000723707298">Apple Podcasts</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">RecSys Summer School&nbsp;'24</span><span class="venue-workshop">Lecture</span></span>
-                        <span class="talk-date">Oct 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://acmrecsys.github.io/rsss2024/#program">Transformers for Recommender Systems</a></h3>
-                        <div class="talk-meta">
-                            <span>ACM RecSys Summer School, Bari · with Craig Macdonald</span>
-                            <a class="styled-link" href="pdf/rsss2024-transformers-for-recsys-slides.pdf">slides</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">Snap Inc.</span><span class="venue-workshop">Invited talk</span></span>
-                        <span class="talk-date">Aug 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title">Effective and Efficient Transformer Models for Sequential Recommendation</h3>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">ESSIR '24</span><span class="venue-workshop">Lecture</span></span>
-                        <span class="talk-date">Jul 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://2024.essir.eu/talks">Neural Recommender Systems</a></h3>
-                        <div class="talk-meta">
-                            <span>European Summer School in Information Retrieval, Amsterdam</span>
-                            <a class="styled-link" href="https://drive.google.com/file/d/12ShfoV_PC72MoVd8pvHpaMGocDFlR_m9/view">slides</a>
-                        </div>
-                    </div>
-                </li>
-            </ul>
-            <details class="talk-more">
-                <summary><span class="talk-more-open">Show 5 earlier talks</span><span class="talk-more-close">Hide earlier talks</span></summary>
-                <ul class="talk-list">
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">GDG Central Asia</span><span class="venue-workshop">Invited talk</span></span>
-                        <span class="talk-date">Jun 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title">Generative Sequential Recommendation</h3>
-                        <div class="talk-meta">
-                            <span>Google Developer Group Central Asia</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">Univ. of Queensland</span><span class="venue-workshop">Invited seminar</span></span>
-                        <span class="talk-date">May 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://uq-ds-seminar.github.io/genrecsys-sasha">Generative Sequential Recommendation</a></h3>
-                        <div class="talk-meta">
-                            <span>Data Science Seminar, University of Queensland (online)</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">ECIR '24</span><span class="venue-workshop">Tutorial</span></span>
-                        <span class="talk-date">Mar 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title"><a href="https://www.ecir2024.org/tutorials/">Transformers for Sequential Recommendation</a></h3>
-                        <div class="talk-meta">
-                            <span>European Conference on Information Retrieval, Glasgow · with Craig Macdonald</span>
-                            <a class="styled-link" href="pdf/ecir2024-transformers-tutorial-slides.pdf">slides</a>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">Netflix</span><span class="venue-workshop">Invited talk</span></span>
-                        <span class="talk-date">Feb 2024</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title">Transformers for Sequential Recommendation with Large Catalogues</h3>
-                        <div class="talk-meta">
-                            <span>Netflix Research Seminar · with Craig Macdonald</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="talk-item">
-                    <div class="talk-side">
-                        <span class="badge venue-badge"><span class="venue-main">UCL</span><span class="venue-workshop">Invited talk</span></span>
-                        <span class="talk-date">Nov 2023</span>
-                    </div>
-                    <div class="talk-body">
-                        <h3 class="talk-title">Scaling Transformer-based Models for Sequential Recommendation</h3>
-                        <div class="talk-meta">
-                            <span>Web Intelligence Group, UCL, London · with Craig Macdonald</span>
-                        </div>
-                    </div>
-                </li>
-                </ul>
-            </details>
-        </div>
-    </section>
+  <section class="block follows" id="talks">
+    <h2>Talks and tutorials</h2>
+    <ul class="columns">
+      <li>
+        <h4>Hypothesis-Driven Shelf Generation for Personalised Recommendation</h4>
+        <small>Dec 2026. Roblox, invited talk, with Yabai Song</small>
+        <p class="links"><a href="https://arxiv.org/abs/2607.25823">paper</a></p>
+      </li>
+      <li>
+        <h4><a href="https://www.meetup.com/sea-search-engines-amsterdam/events/317281578/">Counting vs. Understanding: When Do Language Models Really Help in Search and Recommendation?</a></h4>
+        <small>Nov–Dec 2026. SEA Amsterdam and <a href="http://ir.dcs.gla.ac.uk/talks/">Glasgow IR Seminar</a>, invited talk</small>
+      </li>
+      <li>
+        <h4><a href="https://usrw-workshop.github.io/2026/">Dive Deep: Unified Search and Recommendation</a></h4>
+        <small>Oct 2026. USRW @ RecSys &#x27;26, in-workshop tutorial, with Gustavo Penha</small>
+        <p class="links"><a href="https://usrw-workshop.github.io/2026/tutorial/">slides</a></p>
+      </li>
+      <li>
+        <h4><a href="https://janmaltel.github.io/transformer-based-recsys-tutorial/">Transformer-based Sequential Recommender Systems</a></h4>
+        <small>Sep 2026. RecSys &#x27;26, tutorial, with Jan Malte Lichtenberg</small>
+        <p class="links"><a href="https://janmaltel.github.io/transformer-based-recsys-tutorial/slides/index.html">slides</a></p>
+      </li>
+      <li>
+        <h4><a href="https://recsperts.com/episodes/29-transformers-for-recommender-systems-with-craig-macdonald-and-sasha-petrov">Transformers for Recommender Systems</a></h4>
+        <small>Aug 2025. Recsperts, podcast, with Craig Macdonald</small>
+        <p class="links"><a href="https://open.spotify.com/episode/5DLy3bzJE1MX6v9uvrPo29">Spotify</a> <a href="https://podcasts.apple.com/us/podcast/29-transformers-for-recommender-systems-with-craig/id1587222271?i=1000723707298">Apple Podcasts</a></p>
+      </li>
+      <li>
+        <h4><a href="https://acmrecsys.github.io/rsss2024/#program">Transformers for Recommender Systems</a></h4>
+        <small>Oct 2024. RecSys Summer School &#x27;24, lecture, with Craig Macdonald</small>
+        <p class="links"><a href="pdf/rsss2024-transformers-for-recsys-slides.pdf">slides</a></p>
+      </li>
+      <li>
+        <h4>Effective and Efficient Transformer Models for Sequential Recommendation</h4>
+        <small>Aug 2024. Snap Inc., invited talk</small>
+      </li>
+      <li>
+        <h4><a href="https://2024.essir.eu/talks">Neural Recommender Systems</a></h4>
+        <small>Jul 2024. ESSIR &#x27;24, lecture</small>
+        <p class="links"><a href="https://drive.google.com/file/d/12ShfoV_PC72MoVd8pvHpaMGocDFlR_m9/view">slides</a></p>
+      </li>
+    </ul>
+    <details>
+      <summary>5 earlier talks</summary>
+      <ul class="columns">
+        <li>
+          <h4>Generative Sequential Recommendation</h4>
+          <small>Jun 2024. GDG Central Asia, invited talk</small>
+        </li>
+        <li>
+          <h4><a href="https://uq-ds-seminar.github.io/genrecsys-sasha">Generative Sequential Recommendation</a></h4>
+          <small>May 2024. Univ. of Queensland, invited seminar</small>
+        </li>
+        <li>
+          <h4><a href="https://www.ecir2024.org/tutorials/">Transformers for Sequential Recommendation</a></h4>
+          <small>Mar 2024. ECIR &#x27;24, tutorial, with Craig Macdonald</small>
+          <p class="links"><a href="pdf/ecir2024-transformers-tutorial-slides.pdf">slides</a></p>
+        </li>
+        <li>
+          <h4>Transformers for Sequential Recommendation with Large Catalogues</h4>
+          <small>Feb 2024. Netflix, invited talk, with Craig Macdonald</small>
+        </li>
+        <li>
+          <h4>Scaling Transformer-based Models for Sequential Recommendation</h4>
+          <small>Nov 2023. UCL, invited talk, with Craig Macdonald</small>
+        </li>
+      </ul>
+    </details>
+  </section>
 
-    <section id="publications" aria-labelledby="all-publications-heading">
-        <div class="container">
-            <p class="eyebrow">Complete record</p>
-            <h2 class="section-heading" id="all-publications-heading">All publications</h2>
-            <ul class="publication-list" id="publication-list">
-                <!-- publications:all:start -->
-                <li class="year-heading"><h3>2026</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span></span><span class="badge award-badge">Industry Track</span></div><div class="title-authors-wrapper"><div class="paper-title">Hypothesis-Driven Shelf Generation for Personalised Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Tarun Chillara, Matthew D. Moellman, Lucas de Haas, Yabai Song, Alina Susoykina, Melissa Crawford, Gabriel Negash, Erik Franco, Tasnim Rahman, Binal Jhaveri, Shubham Bansal, Hugues Bouchard, Roberto Mirizzi, Mounia Lalmas, Aloïs Gruson</span><a href="https://arxiv.org/abs/2607.25823" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span><span class="venue-workshop">USRW workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Robust Fusion of Semantic and Behavioural Signals for LLM Reranking in Personalised Search</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Nathan Stein, Erik Lybecker, Emma Schüldt, Daniel Lazarovski, Hugues Bouchard, Mounia Lalmas</span><a href="https://arxiv.org/abs/2609.25825" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span><span class="venue-workshop">USRW workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Do LLM-judges Align with Human Relevance in Cranfield-style Recommender Evaluation?</div><div class="authors-links-wrapper"><span>Gustavo Penha, Aleksandr V. Petrov, Claudia Hauff, Enrico Palumbo, Ali Vardasbi, Edoardo D'Amico, Francesco Fabbri, Alice Wang, Praveen Chandar, Henrik Lindstrom, Hugues Bouchard, Mounia Lalmas</span><a href="https://arxiv.org/abs/2511.23312" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '26</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Do Sequential Recommendation Benchmarks Really Require Higher-Order Sequence Modelling?</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Praveen Chandar, Paul N. Bennett, Hugues Bouchard, Mounia Lalmas</span><a href="https://arxiv.org/abs/2608.19833" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/spotify-research/sequential-capacity-probes" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">JIIS '26</span></span></div><div class="title-authors-wrapper"><div class="paper-title">URecJPQ: Memory-efficient Multimodal Recommendation Models through RecJPQ in Large-Scale Scenarios</div><div class="authors-links-wrapper"><span>Giuseppe Spillo, Zixuan Yi, Aleksandr V. Petrov, Cataldo Musto, Craig Macdonald, Iadh Ounis</span><a href="https://arxiv.org/abs/2606.23291" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/giuspillo/urecjpq" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">arXiv '26</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Fast Adversarial Attacks with Gradient Prediction</div><div class="authors-links-wrapper"><span>Kamil Ciosek, Aleksandr V. Petrov, Nicolò Felicioni, Konstantina Palla</span><a href="https://arxiv.org/abs/2605.14868" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="year-heading"><h3>2025</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">eSASRec: Enhancing Transformer-based Recommendations in a Modular Fashion</div><div class="authors-links-wrapper"><span>Daria Tikhonovich, Nikita Zelinskiy, Aleksandr V. Petrov, Mayya Spirina, Andrei Semenov, Andrey V. Savchenko, Sergei Kuliev</span><a href="https://arxiv.org/abs/2508.06450" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/blondered/transformer_benchmark" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Balancing Accuracy and Novelty with Sub-Item Popularity</div><div class="authors-links-wrapper"><span>Chiara Mallamaci, Aleksandr V. Petrov, Alberto Carlo Maria Mancino, Vito Walter Anelli, Tommaso Di Noia, Craig Macdonald</span><a href="https://arxiv.org/abs/2508.05198" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/sisinflab/Sub-id-Popularity" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '25</span><span class="venue-workshop">CONSEQUENCES workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">LLMs for Estimating Positional Bias in Logged Interaction Data</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Michael Murtagh, Karthik Nagesh</span><a href="https://arxiv.org/abs/2509.03696" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">KDD '25</span><span class="venue-workshop">OARS workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">GLoSS: Generative Language Models with Semantic Search for Sequential Recommendation</div><div class="authors-links-wrapper"><span>Krishna Acharya, Aleksandr V. Petrov, Juba Ziani</span><a href="https://arxiv.org/abs/2506.01910" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">SIGIR '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Efficient Recommendation with Millions of Items by Dynamic Pruning of Sub-Item Embeddings</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald, Nicola Tonellotto</span><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/asash/recjpq_dp_pruning" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">ECIR '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">CountNet: Utilising Repetition Counts in Sequential Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Efi Karra Taniskidou, Sean Murphy</span><a href="https://link.springer.com/chapter/10.1007/978-3-031-88714-7_4" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/asash/CountNet" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">ECIR '25</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Improving Minimax Group Fairness in Sequential Recommendation</div><div class="authors-links-wrapper"><span>Krishna Acharya, David Wardrope, Timos Korres, Aleksandr V. Petrov, Anders Uhrenholt</span><a href="https://arxiv.org/pdf/2501.18117" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/krishnacharya/sequentialrec-fairness" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="year-heading"><h3>2024</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">TORS '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Improving Effectiveness by Reducing Overconfidence in Large Catalogue Sequential Recommendation with gBCE loss</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://dl.acm.org/doi/10.1145/3699521" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/asash/gsasrec" target="_blank" rel="noopener noreferrer" class="styled-link">code</a><a href="https://github.com/asash/gSASRec-pytorch" target="_blank" rel="noopener noreferrer" class="styled-link">code (pytorch)</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Revisiting BPR: A Replicability Study of a Common Recommender System Baseline</div><div class="authors-links-wrapper"><span>Aleksandr Milogradskii, Oleg Lashinin, Alexander P, Marina Ananyeva, Sergey Kolesnikov</span><a href="https://arxiv.org/abs/2409.14217" target="_blank" rel="noopener noreferrer" class="styled-link">paper</a><a href="https://github.com/nemexur/revisit-bpr" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Enhancing Sequential Music Recommendation with Personalized Popularity Awareness</div><div class="authors-links-wrapper"><span>Davide Abbattista, Vito Walter Anelli, Tommaso Di Noia, Craig Macdonald, Aleksandr V. Petrov</span><a href="https://arxiv.org/pdf/2409.04329" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/sisinflab/personalized-popularity-awareness" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Efficient Inference of Sub-Item Id-based Sequential Recommendation Models with Millions of Items</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald, Nicola Tonellotto</span><a href="https://arxiv.org/pdf/2408.09992" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/RecJPQ-TopK" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">IJCAI '24</span></span><span class="badge award-badge">Sister Conferences Best Papers</span></div><div class="title-authors-wrapper"><div class="paper-title">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling (Extended Abstract)</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://www.ijcai.org/proceedings/2024/0939.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/gSASRec-pytorch" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">WWW '24</span><span class="venue-workshop">GenRec workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Aligning GPTRec with Beyond-Accuracy Goals with Reinforcement Learning</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2403.04875.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/gptrec_rl" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">ECIR '24</span></span><span class="badge award-badge">Tutorial</span></div><div class="title-authors-wrapper"><div class="paper-title">Transformers for Sequential Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://github.com/asash/transformers-for-recsys-tutorial" target="_blank" rel="noopener noreferrer" class="styled-link">slides</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-56069-9_49" target="_blank" rel="noopener noreferrer" class="styled-link">extended abstract</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">ECIR '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Shallow Cross-Encoders for Low-Latency Retrieval</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald, Sean MacAvaney</span><a href="https://arxiv.org/pdf/2403.20222.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/shallow-cross-encoders" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">WSDM '24</span></span></div><div class="title-authors-wrapper"><div class="paper-title">RecJPQ: Training Large-Catalogue Sequential Recommenders</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2312.06165.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/RecJPQ" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="year-heading"><h3>2023</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '23</span></span><span class="badge award-badge">Best Paper Award</span></div><div class="title-authors-wrapper"><div class="paper-title">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2308.07192.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/gSASRec-pytorch" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">SIGIR '23</span><span class="venue-workshop">Gen-IR workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Generative Sequential Recommendation with GPTRec</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://arxiv.org/pdf/2306.11114.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">TORS '23</span></span></div><div class="title-authors-wrapper"><div class="paper-title">RSS: Effective and Efficient Training for Sequential Recommendation using Recency Sampling</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://eprints.gla.ac.uk/299238/1/299238.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/bert4rec_repro" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="year-heading"><h3>2022</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '22</span></span><span class="badge award-badge">Best Paper Nominee</span></div><div class="title-authors-wrapper"><div class="paper-title">Effective and Efficient Training for Sequential Recommendation using Recency Sampling</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://eprints.gla.ac.uk/273792/2/273792.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/bert4rec_repro" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '22</span></span></div><div class="title-authors-wrapper"><div class="paper-title">A Systematic Review and Replicability Study of BERT4Rec for Sequential Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Craig Macdonald</span><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/asash/bert4rec_repro" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RecSys '22</span><span class="venue-workshop">CARS workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">MTS Kion Implicit Contextualised Sequential Dataset for Movie Recommendation</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Ildar Safilo, Daria Tikhonovich, Dmitry Ignatov</span><a href="https://arxiv.org/pdf/2209.00325.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a><a href="https://github.com/MobileTeleSystems/RecTools/tree/main/datasets/KION" target="_blank" rel="noopener noreferrer" class="styled-link">code</a></div></div></li>
-                <li class="year-heading"><h3>2021</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">WSDM '21</span><span class="venue-workshop">WebTour workshop</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Attention-based neural re-ranking approach for next city in trip recommendations</div><div class="authors-links-wrapper"><span>Aleksandr V. Petrov, Yuriy Makarov</span><a href="https://ceur-ws.org/Vol-2855/challenge_short_6.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a></div></div></li>
-                <li class="year-heading"><h3>2013</h3></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">ICAI '13</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Association-Based Identification of Internet Users Interest</div><div class="authors-links-wrapper"><span>Michael Charnine, Aleksandr V. Petrov, Kuznetsov, I.</span><a href="https://asash.github.io/pdf/ICA2119.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a></div></div></li>
-                <li class="paper-item"><div class="badge-container"><span class="badge venue-badge"><span class="venue-main">RSDL '13</span></span></div><div class="title-authors-wrapper"><div class="paper-title">Methodology for taking into account the interests of the user when working on the Internet based on his profile and associative links</div><div class="authors-links-wrapper"><span>Michael Charnine, Petrov, A., Kuznetsov, I.</span><a href="https://asash.github.io/pdf/rus_assoc.pdf" target="_blank" rel="noopener noreferrer" class="styled-link">pdf</a></div></div></li>
-                <!-- publications:all:end -->
-            </ul>
-        </div>
-    </section>
+  <section class="block follows" id="publications">
+    <h2 id="all-publications-heading">All publications</h2>
+    <!-- Generated by build.py from papers.json: edit the JSON, not this list. -->
+      <!-- publications:all:start -->
+      <section class="year"><h3>2026</h3><ul class="columns">
+        <li><h4><a href="https://arxiv.org/abs/2607.25823">Hypothesis-Driven Shelf Generation for Personalised Recommendation</a></h4><small>RecSys 2026. <b>Aleksandr V. Petrov</b>, Tarun Chillara, Matthew D. Moellman, Lucas de Haas, Yabai Song, Alina Susoykina, Melissa Crawford, Gabriel Negash, Erik Franco, Tasnim Rahman, Binal Jhaveri, Shubham Bansal, Hugues Bouchard, Roberto Mirizzi, Mounia Lalmas, Aloïs Gruson</small><p class="links"><a href="https://arxiv.org/abs/2607.25823">paper</a> <em class="tag">Industry Track</em></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2609.25825">Robust Fusion of Semantic and Behavioural Signals for LLM Reranking in Personalised Search</a></h4><small>RecSys (USRW workshop) 2026. <b>Aleksandr V. Petrov</b>, Nathan Stein, Erik Lybecker, Emma Schüldt, Daniel Lazarovski, Hugues Bouchard, Mounia Lalmas</small><p class="links"><a href="https://arxiv.org/abs/2609.25825">paper</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2511.23312">Do LLM-judges Align with Human Relevance in Cranfield-style Recommender Evaluation?</a></h4><small>RecSys (USRW workshop) 2026. Gustavo Penha, <b>Aleksandr V. Petrov</b>, Claudia Hauff, Enrico Palumbo, Ali Vardasbi, Edoardo D&#x27;Amico, Francesco Fabbri, Alice Wang, Praveen Chandar, Henrik Lindstrom, Hugues Bouchard, Mounia Lalmas</small><p class="links"><a href="https://arxiv.org/abs/2511.23312">paper</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2608.19833">Do Sequential Recommendation Benchmarks Really Require Higher-Order Sequence Modelling?</a></h4><small>RecSys 2026. <b>Aleksandr V. Petrov</b>, Praveen Chandar, Paul N. Bennett, Hugues Bouchard, Mounia Lalmas</small><p class="links"><a href="https://arxiv.org/abs/2608.19833">paper</a> <a href="https://github.com/spotify-research/sequential-capacity-probes">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2606.23291">URecJPQ: Memory-efficient Multimodal Recommendation Models through RecJPQ in Large-Scale Scenarios</a></h4><small>JIIS 2026. Giuseppe Spillo, Zixuan Yi, <b>Aleksandr V. Petrov</b>, Cataldo Musto, Craig Macdonald, Iadh Ounis</small><p class="links"><a href="https://arxiv.org/abs/2606.23291">paper</a> <a href="https://github.com/giuspillo/urecjpq">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2605.14868">Fast Adversarial Attacks with Gradient Prediction</a></h4><small>arXiv 2026. Kamil Ciosek, <b>Aleksandr V. Petrov</b>, Nicolò Felicioni, Konstantina Palla</small><p class="links"><a href="https://arxiv.org/abs/2605.14868">paper</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2025</h3><ul class="columns">
+        <li><h4><a href="https://arxiv.org/abs/2508.06450">eSASRec: Enhancing Transformer-based Recommendations in a Modular Fashion</a></h4><small>RecSys 2025. Daria Tikhonovich, Nikita Zelinskiy, <b>Aleksandr V. Petrov</b>, Mayya Spirina, Andrei Semenov, Andrey V. Savchenko, Sergei Kuliev</small><p class="links"><a href="https://arxiv.org/abs/2508.06450">paper</a> <a href="https://github.com/blondered/transformer_benchmark">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2508.05198">Balancing Accuracy and Novelty with Sub-Item Popularity</a></h4><small>RecSys 2025. Chiara Mallamaci, <b>Aleksandr V. Petrov</b>, Alberto Carlo Maria Mancino, Vito Walter Anelli, Tommaso Di Noia, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/abs/2508.05198">paper</a> <a href="https://github.com/sisinflab/Sub-id-Popularity">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2509.03696">LLMs for Estimating Positional Bias in Logged Interaction Data</a></h4><small>RecSys (CONSEQUENCES workshop) 2025. <b>Aleksandr V. Petrov</b>, Michael Murtagh, Karthik Nagesh</small><p class="links"><a href="https://arxiv.org/abs/2509.03696">paper</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2506.01910">GLoSS: Generative Language Models with Semantic Search for Sequential Recommendation</a></h4><small>KDD (OARS workshop) 2025. Krishna Acharya, <b>Aleksandr V. Petrov</b>, Juba Ziani</small><p class="links"><a href="https://arxiv.org/abs/2506.01910">paper</a></p></li>
+        <li><h4><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963">Efficient Recommendation with Millions of Items by Dynamic Pruning of Sub-Item Embeddings</a></h4><small>SIGIR 2025. <b>Aleksandr V. Petrov</b>, Craig Macdonald, Nicola Tonellotto</small><p class="links"><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3729963">paper</a> <a href="https://github.com/asash/recjpq_dp_pruning">code</a></p></li>
+        <li><h4><a href="https://link.springer.com/chapter/10.1007/978-3-031-88714-7_4">CountNet: Utilising Repetition Counts in Sequential Recommendation</a></h4><small>ECIR 2025. <b>Aleksandr V. Petrov</b>, Efi Karra Taniskidou, Sean Murphy</small><p class="links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-88714-7_4">paper</a> <a href="https://github.com/asash/CountNet">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2501.18117">Improving Minimax Group Fairness in Sequential Recommendation</a></h4><small>ECIR 2025. Krishna Acharya, David Wardrope, Timos Korres, <b>Aleksandr V. Petrov</b>, Anders Uhrenholt</small><p class="links"><a href="https://arxiv.org/pdf/2501.18117">pdf</a> <a href="https://github.com/krishnacharya/sequentialrec-fairness">code</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2024</h3><ul class="columns">
+        <li><h4><a href="https://dl.acm.org/doi/10.1145/3699521">Improving Effectiveness by Reducing Overconfidence in Large Catalogue Sequential Recommendation with gBCE loss</a></h4><small>TORS 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://dl.acm.org/doi/10.1145/3699521">paper</a> <a href="https://github.com/asash/gsasrec">code</a> <a href="https://github.com/asash/gSASRec-pytorch">code (pytorch)</a></p></li>
+        <li><h4><a href="https://arxiv.org/abs/2409.14217">Revisiting BPR: A Replicability Study of a Common Recommender System Baseline</a></h4><small>RecSys 2024. Aleksandr Milogradskii, Oleg Lashinin, <b>Aleksandr V. Petrov</b>, Marina Ananyeva, Sergey Kolesnikov</small><p class="links"><a href="https://arxiv.org/abs/2409.14217">paper</a> <a href="https://github.com/nemexur/revisit-bpr">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2409.04329">Enhancing Sequential Music Recommendation with Personalized Popularity Awareness</a></h4><small>RecSys 2024. Davide Abbattista, Vito Walter Anelli, Tommaso Di Noia, Craig Macdonald, <b>Aleksandr V. Petrov</b></small><p class="links"><a href="https://arxiv.org/pdf/2409.04329">pdf</a> <a href="https://github.com/sisinflab/personalized-popularity-awareness">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2408.09992">Efficient Inference of Sub-Item Id-based Sequential Recommendation Models with Millions of Items</a></h4><small>RecSys 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald, Nicola Tonellotto</small><p class="links"><a href="https://arxiv.org/pdf/2408.09992">pdf</a> <a href="https://github.com/asash/RecJPQ-TopK">code</a></p></li>
+        <li><h4><a href="https://www.ijcai.org/proceedings/2024/0939.pdf">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling (Extended Abstract)</a></h4><small>IJCAI 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://www.ijcai.org/proceedings/2024/0939.pdf">pdf</a> <a href="https://github.com/asash/gSASRec-pytorch">code</a> <em class="tag">Sister Conferences Best Papers</em></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2403.04875.pdf">Aligning GPTRec with Beyond-Accuracy Goals with Reinforcement Learning</a></h4><small>WWW (GenRec workshop) 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2403.04875.pdf">pdf</a> <a href="https://github.com/asash/gptrec_rl">code</a></p></li>
+        <li><h4><a href="https://github.com/asash/transformers-for-recsys-tutorial">Transformers for Sequential Recommendation</a></h4><small>ECIR 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://github.com/asash/transformers-for-recsys-tutorial">slides</a> <a href="https://link.springer.com/chapter/10.1007/978-3-031-56069-9_49">extended abstract</a> <em class="tag">Tutorial</em></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2403.20222.pdf">Shallow Cross-Encoders for Low-Latency Retrieval</a></h4><small>ECIR 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald, Sean MacAvaney</small><p class="links"><a href="https://arxiv.org/pdf/2403.20222.pdf">pdf</a> <a href="https://github.com/asash/shallow-cross-encoders">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2312.06165.pdf">RecJPQ: Training Large-Catalogue Sequential Recommenders</a></h4><small>WSDM 2024. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2312.06165.pdf">pdf</a> <a href="https://github.com/asash/RecJPQ">code</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2023</h3><ul class="columns">
+        <li><h4><a href="https://arxiv.org/pdf/2308.07192.pdf">gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling</a></h4><small>RecSys 2023. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2308.07192.pdf">pdf</a> <a href="https://github.com/asash/gSASRec-pytorch">code</a> <em class="tag">Best Paper Award</em></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2306.11114.pdf">Generative Sequential Recommendation with GPTRec</a></h4><small>SIGIR (Gen-IR workshop) 2023. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://arxiv.org/pdf/2306.11114.pdf">pdf</a></p></li>
+        <li><h4><a href="https://eprints.gla.ac.uk/299238/1/299238.pdf">RSS: Effective and Efficient Training for Sequential Recommendation using Recency Sampling</a></h4><small>TORS 2023. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://eprints.gla.ac.uk/299238/1/299238.pdf">pdf</a> <a href="https://github.com/asash/bert4rec_repro">code</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2022</h3><ul class="columns">
+        <li><h4><a href="https://eprints.gla.ac.uk/273792/2/273792.pdf">Effective and Efficient Training for Sequential Recommendation using Recency Sampling</a></h4><small>RecSys 2022. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://eprints.gla.ac.uk/273792/2/273792.pdf">pdf</a> <a href="https://github.com/asash/bert4rec_repro">code</a> <em class="tag">Best Paper Nominee</em></p></li>
+        <li><h4><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf">A Systematic Review and Replicability Study of BERT4Rec for Sequential Recommendation</a></h4><small>RecSys 2022. <b>Aleksandr V. Petrov</b>, Craig Macdonald</small><p class="links"><a href="https://eprints.gla.ac.uk/275645/2/275645.pdf">pdf</a> <a href="https://github.com/asash/bert4rec_repro">code</a></p></li>
+        <li><h4><a href="https://arxiv.org/pdf/2209.00325.pdf">MTS Kion Implicit Contextualised Sequential Dataset for Movie Recommendation</a></h4><small>RecSys (CARS workshop) 2022. <b>Aleksandr V. Petrov</b>, Ildar Safilo, Daria Tikhonovich, Dmitry Ignatov</small><p class="links"><a href="https://arxiv.org/pdf/2209.00325.pdf">pdf</a> <a href="https://github.com/MobileTeleSystems/RecTools/tree/main/datasets/KION">code</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2021</h3><ul class="columns">
+        <li><h4><a href="https://ceur-ws.org/Vol-2855/challenge_short_6.pdf">Attention-based neural re-ranking approach for next city in trip recommendations</a></h4><small>WSDM (WebTour workshop) 2021. <b>Aleksandr V. Petrov</b>, Yuriy Makarov</small><p class="links"><a href="https://ceur-ws.org/Vol-2855/challenge_short_6.pdf">pdf</a></p></li>
+      </ul></section>
+      <section class="year"><h3>2013</h3><ul class="columns">
+        <li><h4><a href="https://asash.github.io/pdf/ICA2119.pdf">Association-Based Identification of Internet Users Interest</a></h4><small>ICAI 2013. Michael Charnine, <b>Aleksandr V. Petrov</b>, Kuznetsov, I.</small><p class="links"><a href="https://asash.github.io/pdf/ICA2119.pdf">pdf</a></p></li>
+        <li><h4><a href="https://asash.github.io/pdf/rus_assoc.pdf">Methodology for taking into account the interests of the user when working on the Internet based on his profile and associative links</a></h4><small>RSDL 2013. Michael Charnine, <b>Petrov, A.</b>, Kuznetsov, I.</small><p class="links"><a href="https://asash.github.io/pdf/rus_assoc.pdf">pdf</a></p></li>
+      </ul></section>
+      <!-- publications:all:end -->
+  </section>
 </main>
+
+<footer class="block panel">
+  <p><a href="mailto:firexel@gmail.com">firexel@gmail.com</a></p>
+  <p class="contacts"><a href="cv.html">CV</a> <a href="https://scholar.google.com/citations?user=Cw7DY8IAAAAJ&amp;hl=en">Google Scholar</a> <a href="https://github.com/asash">GitHub</a> <a href="https://www.linkedin.com/in/asash/">LinkedIn</a> <a href="pdf/AleksandrPetrovThesis.pdf">Thesis</a></p>
+</footer>
 </body>
 </html>
