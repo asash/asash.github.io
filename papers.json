@@ -108,7 +108,7 @@
       "topic": "Large catalogues",
       "short": "Dynamic pruning",
       "figure": "figures/dynamic-pruning.svg",
-      "links":  [{"name": "paper", "url": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729963"},
+      "links":  [{"name": "paper", "url": "https://arxiv.org/abs/2505.00560"},
                 {"name": "code", "url": "https://github.com/asash/recjpq_dp_pruning"}],
        "awards": []
     },
@@ -258,7 +258,7 @@
       "authors": ["Aleksandr V. Petrov", "Craig Macdonald"],
       "venue": "TORS",
       "year": 2023,
-      "links": [{"name": "pdf", "url": "https://eprints.gla.ac.uk/299238/1/299238.pdf"},
+      "links": [{"name": "pdf", "url": "https://eprints.gla.ac.uk/299238/2/299238.pdf"},
                  {"name": "code", "url": "https://github.com/asash/bert4rec_repro"}],
       "awards": []
     },
