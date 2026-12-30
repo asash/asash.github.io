@@ -2,8 +2,9 @@
 """Render papers.json into static publication lists in index.html.
 
 Every paper appears in the full list. A paper also appears in "Selected papers"
-when it has "selected": <position>. Two more optional fields are used there:
+when it has "selected": <position>. More optional fields are used there:
 "summary" (a sentence or two) and "figure" (path to an SVG drawing).
+"topic" and "short" (a short name) add the paper to the index above the drawings.
 """
 import html
 import json
@@ -18,6 +19,9 @@ MAX_SELECTED_AUTHORS = 5
 
 SELECTED_MARKER = re.compile(
     r"(<!-- publications:selected:start -->).*?(<!-- publications:selected:end -->)", re.S
+)
+TOPICS_MARKER = re.compile(
+    r"(<!-- publications:topics:start -->).*?(<!-- publications:topics:end -->)", re.S
 )
 ALL_MARKER = re.compile(
     r"(<!-- publications:all:start -->).*?(<!-- publications:all:end -->)", re.S
@@ -78,13 +82,37 @@ def render_figure(paper):
     return f'<a class="figure" href="{esc(links[0]["url"])}">{image}</a>'
 
 
+def selected_papers(papers):
+    return sorted((p for p in papers if p.get("selected")), key=lambda p: p["selected"])
+
+
+def in_index(paper):
+    return bool(paper.get("topic") and paper.get("short"))
+
+
+def anchor_of(paper):
+    return "paper-" + re.sub(r"[^a-z0-9]+", "-", paper["short"].lower()).strip("-")
+
+
+def render_topics(papers):
+    topics = {}
+    for paper in filter(in_index, selected_papers(papers)):
+        topics.setdefault(paper["topic"], []).append(
+            f'<a target="_self" href="#{anchor_of(paper)}">{esc(paper["short"])}</a>'
+        )
+    return f"\n{INDENT}".join(
+        f"<div><dt>{esc(topic)}</dt><dd>{' '.join(links)}</dd></div>"
+        for topic, links in topics.items()
+    )
+
+
 def render_selected(papers):
-    selected = sorted((p for p in papers if p.get("selected")), key=lambda p: p["selected"])
     items = []
-    for paper in selected:
+    for paper in selected_papers(papers):
+        anchor = f' id="{anchor_of(paper)}"' if in_index(paper) else ""
         summary = f'<p>{esc(paper["summary"])}</p>' if paper.get("summary") else ""
         items.append(
-            f"<li>{render_figure(paper)}"
+            f"<li{anchor}>{render_figure(paper)}"
             f'<div><span class="venue">{venue_of(paper)}{render_tags(paper)}</span>'
             f"<h3>{linked_title(paper)}</h3>{summary}"
             f"<small>{render_authors(paper, MAX_SELECTED_AUTHORS)}</small>"
@@ -124,6 +152,7 @@ def inject(source, pattern, content):
 def main():
     papers = json.loads(PAPERS.read_text(encoding="utf-8"))
     source = INDEX.read_text(encoding="utf-8")
+    source = inject(source, TOPICS_MARKER, render_topics(papers))
     source = inject(source, SELECTED_MARKER, render_selected(papers))
     source = inject(source, ALL_MARKER, render_all(papers))
     INDEX.write_text(source, encoding="utf-8")
